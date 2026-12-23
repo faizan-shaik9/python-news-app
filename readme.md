@@ -11,3 +11,4 @@ This is my Python News App.
 - Search news by topic
 - Display news headlines
 - Select an article
+and
